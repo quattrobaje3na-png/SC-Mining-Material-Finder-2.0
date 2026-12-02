@@ -770,7 +770,7 @@
       /* The indent and the rule down the left are the whole point: they say
          "contained by" at a glance, which a comma-separated tail never did. */
       + '.nc-sub{margin:.25rem 0 .1rem .85rem;padding-left:.6rem;'
-      + 'border-left:2px solid rgba(255,255,255,.14);font-size:.82em;'
+      + 'border-left:2px solid rgba(255,255,255,.14);font-size:.92em;'
       + 'font-weight:400;line-height:1.45;opacity:.92}'
       + '.nc-grp{margin:.2rem 0}'
       + '.nc-grp-alt{margin-top:.3rem}'
@@ -796,7 +796,7 @@
       + '.nc-parts-wrap{margin-top:.25rem}'
       + '.nc-clus{display:inline-block;margin-left:.4rem;padding:.02rem .35rem;'
       + 'border-radius:3px;border:1px dashed rgba(255,255,255,.22);opacity:.85;'
-      + 'font-size:.78rem;white-space:nowrap;cursor:help}'
+      + 'font-size:.875rem;white-space:nowrap;cursor:help}'
       + '.nc-clus-line{margin:.15rem 0 .3rem;opacity:.9}'
       + '.nc-clus-prox{opacity:.6}'
       /* Shaped like .loc-method-group so it reads as a fourth section of the
@@ -807,14 +807,14 @@
       /* margin 0 like .loc-method-group: the parent's 15px gap spaces it. */
       + 'border-radius:6px;padding:12px;margin:0}'
       + '.nc-cave-title{margin:0 0 .45rem;font-size:.8rem;font-weight:700;'
-      + 'text-transform:uppercase;letter-spacing:.5px;color:#5a7a94}'
+      + 'text-transform:uppercase;letter-spacing:.5px;color:#839cb0}'
       + '.nc-cave-chips{display:flex;flex-wrap:wrap;gap:.3rem}'
       + '.nc-cave-chip{display:inline-flex;align-items:baseline;gap:.35rem;'
       + 'padding:.1rem .45rem;border-radius:4px;'
       + 'background:rgba(167,139,250,.1);border:1px solid rgba(167,139,250,.28)}'
-      + '.nc-cave-ore{font-size:.82rem}'
-      + '.nc-cave-pct{font-size:.78rem;color:#a78bfa;font-variant-numeric:tabular-nums}'
-      + '.nc-cave-foot{margin-top:.4rem;font-size:.74rem;color:#5a7a94}'
+      + '.nc-cave-ore{font-size:.875rem}'
+      + '.nc-cave-pct{font-size:.8125rem;color:#a78bfa;font-variant-numeric:tabular-nums}'
+      + '.nc-cave-foot{margin-top:.4rem;font-size:.8125rem;color:#839cb0}'
       + '.nc-subs-ctl{display:block;margin-top:.5rem;font-size:.8rem;opacity:.85;'
       + 'cursor:pointer}'
       + '.nc-synth .loc-mat-name{opacity:.95;font-style:italic}'
@@ -863,7 +863,7 @@
       /* The collapsed summary line. Reads as a control, not a heading, so it
          is obvious there is more behind it. */
       + '.nc-rocks-toggle{display:inline-block;margin-top:.15rem;padding:.05rem 0;'
-      + 'border:0;background:none;font:inherit;font-size:.9em;color:inherit;'
+      + 'border:0;background:none;font:inherit;font-size:1em;color:inherit;'
       + 'opacity:.72;cursor:pointer;text-decoration:underline dotted}'
       + '.nc-rocks-toggle:hover{opacity:1}'
       + '.nc-rocks-toggle::before{content:"\\25B8";display:inline-block;'
@@ -874,8 +874,8 @@
       /* Jump bar. Sits above the first method section in each location card. */
       + '.nc-jump{display:flex;flex-wrap:wrap;gap:.35rem;margin:0 0 .5rem}'
       + '.nc-jump-lnk{padding:.1rem .5rem;border-radius:99px;cursor:pointer;'
-      + 'font:inherit;font-size:.8em;letter-spacing:.02em;'
-      + 'color:var(--text-muted,#5a7a94);background:var(--bg-base,#050709);'
+      + 'font:inherit;font-size:.875rem;letter-spacing:.02em;'
+      + 'color:var(--text-muted,#839cb0);background:var(--bg-base,#050709);'
       + 'border:1px solid var(--border,#172030)}'
       + '.nc-jump-lnk:hover{color:var(--text-main,#e0eaf5);'
       + 'border-color:var(--accent,#00e5a0)}'
@@ -888,7 +888,7 @@
       + '.nc-subpart{opacity:.82}'
       + '.nc-box{margin-top:.75rem;padding:.6rem .7rem;border-radius:6px;'
       + 'background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08)}'
-      + '.nc-title{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;'
+      + '.nc-title{font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;'
       + 'opacity:.7;margin-bottom:.45rem}'
       + '.nc-ore{min-width:9rem}'
       + '.nc-band{font-family:var(--mono,monospace);opacity:.9}'

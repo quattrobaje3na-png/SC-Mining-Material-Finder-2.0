@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-<head>
+<head><script>try{if(window.self===window.top){document.documentElement.className+=" tp-standalone"}}catch(e){}</script>
     <meta charset="UTF-8">
     <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" name="viewport">
     <!-- This page is an IFRAME inside
@@ -32,7 +32,7 @@
                 "name": "How do I use the RS signature scanner?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Switch to the Signature Checker tab and type the raw RS number shown on your ship's mining HUD into the scanner input. The tool runs exact cluster math against the full signature database and instantly returns the matching material, rarity tier, mining method, and how many nodes make up that cluster."
+                    "text": "Open the Signature Scanner at the top of the page and type the raw RS number shown on your ship's mining HUD into the scanner input. The tool runs exact cluster math against the full signature database and instantly returns the matching material, rarity tier, mining method, and how many nodes make up that cluster."
                 }
             },
             {
@@ -79,7 +79,37 @@
     }
     </script>
 
-    <style>@import url(https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap);:root{--bg-base:#050709;--bg-card:#0c0f14;--border:#172030;--text-main:#e0eaf5;--text-muted:#5a7a94;--accent:#00e5a0;--theme:#60a0ff;--gold:#ff9500;--success:#00e5a0;--error:#ef4444;--tier-l:#a78bfa;--tier-e:#ff9500;--tier-r:#60a0ff;--tier-u:#00e5a0;--tier-c:#5a7a94;--mono:'Share Tech Mono',monospace;--heading:'Orbitron',sans-serif;--ui:'Rajdhani',system-ui,sans-serif}
+    <style>/* tp-cross-promo */
+.tp-offsite{display:none}
+.tp-standalone .tp-offsite{display:block}
+.tp-bar{box-sizing:border-box;width:100%;padding:9px 16px;background:var(--bg-card);
+border-bottom:1px solid var(--border);text-align:center;font-family:var(--ui);
+font-size:.86rem;color:var(--text-muted)}
+.tp-bar a{color:var(--accent);font-weight:700;text-decoration:none}
+.tp-bar a:hover{text-decoration:underline}
+.tp-bar .tp-sep{color:var(--text-muted);margin:0 10px}
+.tp-promo{max-width:1200px;margin:34px auto 0;padding:26px 4px 0;
+border-top:1px solid var(--border);font-family:var(--ui)}
+.tp-promo h2{font-family:var(--heading);font-size:1.25rem;color:var(--text-main);
+margin:0 0 6px;letter-spacing:.02em}
+.tp-promo .tp-lead{color:var(--text-muted);font-size:1rem;line-height:1.6;margin:0 0 18px}
+.tp-promo .tp-lead a{color:var(--accent)}
+.tp-grid{display:flex;flex-wrap:wrap;gap:14px}
+.tp-card{flex:1 1 260px;min-width:0;background:var(--bg-card);border:1px solid var(--border);
+border-radius:6px;padding:16px 16px 18px}
+.tp-card h3{font-family:var(--heading);font-size:1.0625rem;color:var(--accent);margin:0 0 7px}
+.tp-card p{color:var(--text-muted);font-size:.95rem;line-height:1.55;margin:0 0 14px}
+.tp-btn{display:inline-block;background:var(--accent);color:var(--bg-base);padding:8px 16px;
+border-radius:4px;font-weight:700;font-size:.8rem;text-decoration:none;letter-spacing:.03em}
+.tp-btn:hover{filter:brightness(1.12)}
+.tp-ref{max-width:1200px;margin:22px auto 0;padding:18px 18px 20px;
+background:rgba(255,149,0,.05);border:1px solid rgba(255,149,0,.3);border-radius:6px;
+font-family:var(--ui)}
+.tp-ref h3{font-family:var(--heading);font-size:1.0625rem;color:var(--gold);margin:0 0 7px}
+.tp-ref p{color:var(--text-muted);font-size:.95rem;line-height:1.55;margin:0 0 14px}
+.tp-ref .tp-btn{background:var(--gold)}
+@media(max-width:600px){.tp-bar{font-size:.8rem}.tp-card{flex:1 1 100%}}
+/* end tp-cross-promo */@import url(https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap);:root{--bg-base:#050709;--bg-card:#0c0f14;--border:#172030;--text-main:#e0eaf5;--text-muted:#839cb0;--accent:#00e5a0;--theme:#60a0ff;--gold:#ff9500;--success:#00e5a0;--error:#f15e5e;--tier-l:#a78bfa;--tier-e:#ff9500;--tier-r:#60a0ff;--tier-u:#00e5a0;--tier-c:#839cb0;--mono:'Share Tech Mono',monospace;--heading:'Orbitron',sans-serif;--ui:'Rajdhani',system-ui,sans-serif}
 *{box-sizing:border-box;font-family:var(--ui),system-ui,-apple-system,sans-serif}
 body{background-color:var(--bg-base);color:var(--text-main);margin:0;padding:20px;font-size:16px}
 body::before{content:'';position:fixed;inset:0;background:linear-gradient(rgba(0,229,160,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(0,229,160,.05) 1px,transparent 1px);background-size:40px 40px;pointer-events:none;z-index:9998}
@@ -105,9 +135,9 @@ body::after{content:'';position:fixed;inset:0;background:repeating-linear-gradie
 .header-sub-cta{display:flex;align-items:center;gap:10px;background:#1a1a1c;padding:6px 10px;border-radius:8px;border:1px solid #333;border-left:3px solid #d47631;white-space:nowrap}
 .header-sub-text{display:flex;flex-direction:column;gap:1px;text-align:left}
 .header-sub-title{color:#fff;font-size:.8rem;font-weight:700;margin:0;letter-spacing:.2px;white-space:nowrap}
-.header-sub-desc{color:#8a8a8a;font-size:.65rem;margin:0;white-space:nowrap}
-.sub-action-btn{display:inline-flex;align-items:center;background:linear-gradient(180deg,red 0,#c00 100%);color:#fff;text-decoration:none;padding:6px 12px;border-radius:6px;font-weight:800;font-size:.78rem;letter-spacing:.5px;box-shadow:0 3px 0 #900,0 4px 8px rgba(0,0,0,.3);transition:transform .1s ease,box-shadow .1s ease,background .2s ease;white-space:nowrap;flex-shrink:0}
-.sub-action-btn:hover{background:linear-gradient(180deg,#ff1a1a 0,#e60000 100%)}
+.header-sub-desc{color:#a3a3a3;font-size:.75rem;margin:0;white-space:nowrap}
+.sub-action-btn{display:inline-flex;align-items:center;background:linear-gradient(180deg,#cc0000 0,#b00000 100%);color:#fff;text-decoration:none;padding:6px 12px;border-radius:6px;font-weight:800;font-size:.78rem;letter-spacing:.5px;box-shadow:0 3px 0 #900,0 4px 8px rgba(0,0,0,.3);transition:transform .1s ease,box-shadow .1s ease,background .2s ease;white-space:nowrap;flex-shrink:0}
+.sub-action-btn:hover{background:linear-gradient(180deg,#d40000 0,#b80000 100%)}
 .sub-action-btn:active{transform:translateY(3px);box-shadow:0 0 0 #900,0 1px 4px rgba(0,0,0,.3)}
 .sub-action-logo{width:16px;height:16px;border-radius:50%;margin-right:6px;border:1px solid rgba(255,255,255,.3);box-shadow:0 0 5px rgba(0,0,0,.2)}
 .header-cta-row{display:flex;gap:8px;flex-wrap:nowrap;min-width:0}
@@ -123,7 +153,7 @@ body::after{content:'';position:fixed;inset:0;background:repeating-linear-gradie
 .header-sub-text{text-align:center}
 .header-sub-desc,.header-sub-title{white-space:normal}
 .sub-action-btn{justify-content:center}}.tab-bar{display:flex;gap:8px;flex-shrink:0;flex-wrap:wrap}
-.tab-btn{background:var(--bg-base);color:var(--text-muted);border:1px solid var(--border);padding:8px 14px;border-radius:4px;cursor:pointer;font-size:.82rem;font-weight:600;transition:.2s;text-transform:uppercase;letter-spacing:.5px;white-space:nowrap}
+.tab-btn{background:var(--bg-base);color:var(--text-muted);border:1px solid var(--border);padding:8px 14px;border-radius:4px;cursor:pointer;font-size:.875rem;font-weight:600;transition:.2s;text-transform:uppercase;letter-spacing:.5px;white-space:nowrap}
 .tab-btn:hover{background:var(--border);color:var(--text-main)}
 .tab-btn.active{background:rgba(0,229,160,.1);color:var(--accent);border-color:var(--accent)}
 .tool-guide-line{margin:6px 0 4px;color:var(--accent);font-weight:700;font-size:.95rem;letter-spacing:.6px;text-transform:uppercase}
@@ -137,19 +167,19 @@ body::after{content:'';position:fixed;inset:0;background:repeating-linear-gradie
 .mg-plus{color:var(--text-muted);font-size:.75rem}
 .mguide{display:grid;gap:8px;max-width:900px}
 .mguide details{background:var(--bg-base);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:4px}
-.mguide summary{cursor:pointer;padding:11px 13px;font-weight:700;font-size:.85rem;text-transform:uppercase;letter-spacing:.5px;color:var(--accent);list-style:none}
+.mguide summary{cursor:pointer;padding:11px 13px;font-weight:700;font-size:.9375rem;text-transform:uppercase;letter-spacing:.5px;color:var(--accent);list-style:none}
 .mguide summary::-webkit-details-marker{display:none}
 .mguide summary::after{content:"+";float:right;color:var(--text-muted)}
 .mguide details[open] summary::after{content:"−"}
 .mguide summary:hover{background:var(--border)}
 .mguide .mg-body{padding:0 13px 12px}
-.mguide p{margin:0 0 10px;font-size:.88rem;line-height:1.7;color:var(--text-main)}
-.mguide ol,.mguide ul{margin:0 0 10px;padding-left:20px;font-size:.88rem;line-height:1.7;color:var(--text-main)}
+.mguide p{margin:0 0 10px;font-size:1rem;line-height:1.7;color:var(--text-main)}
+.mguide ol,.mguide ul{margin:0 0 10px;padding-left:20px;font-size:1rem;line-height:1.7;color:var(--text-main)}
 .mguide li{margin:0 0 5px}
 .mguide b{color:var(--accent)}
 .mguide .mg-key{font-family:monospace;background:var(--border);padding:1px 6px;border-radius:3px;color:var(--text-main)}
-.mguide .mg-lead{color:var(--text-muted);font-size:.85rem;margin-bottom:12px}
-.mguide .mg-warn{border-left:3px solid #ffb300;padding-left:10px;color:var(--text-muted);font-size:.85rem}
+.mguide .mg-lead{color:var(--text-muted);font-size:.95rem;margin-bottom:12px}
+.mguide .mg-warn{border-left:3px solid #ffb300;padding-left:10px;color:var(--text-muted);font-size:.95rem}
 .advisory-box{background:rgba(0,229,160,.08);border:1px solid rgba(0,229,160,.25);border-left:4px solid var(--accent);padding:15px 20px;border-radius:4px;margin-bottom:25px;display:flex;align-items:flex-start;gap:15px}
 .advisory-icon{font-size:1.5rem;margin-top:2px}
 .advisory-text{font-size:.95rem;color:var(--text-main);line-height:1.5}
@@ -157,7 +187,7 @@ body::after{content:'';position:fixed;inset:0;background:repeating-linear-gradie
 .advisory-text span{display:block;margin-top:8px;color:var(--theme);font-weight:600}
 .gear-howto-box{background:rgba(96,160,255,.06);border:1px solid rgba(96,160,255,.25);border-left:4px solid var(--theme);padding:15px 20px;border-radius:4px;margin-bottom:20px}
 .gear-howto-title{font-family:var(--heading);font-size:.85rem;font-weight:700;color:var(--theme);text-transform:uppercase;letter-spacing:1px;margin:0 0 10px 0}
-.gear-howto-list{margin:0;padding-left:20px;color:var(--text-main);font-size:.9rem;line-height:1.6}
+.gear-howto-list{margin:0;padding-left:20px;color:var(--text-main);font-size:1rem;line-height:1.6}
 .gear-howto-list li{margin-bottom:4px}
 .gear-howto-list li:last-child{margin-bottom:0}
 .gear-howto-list strong{color:var(--accent)}
@@ -166,17 +196,17 @@ body::after{content:'';position:fixed;inset:0;background:repeating-linear-gradie
 .manual-builder-results-col{flex:1 1 0;min-width:0}
 @media (max-width:950px){.manual-builder-layout{flex-direction:column}
 .manual-builder-col{flex:1 1 auto;max-width:none;width:100%}}.stat-tooltip-pop-global{position:fixed;z-index:999;display:none;min-width:200px;max-width:280px;background:var(--bg-card);border:1px solid var(--accent);border-radius:6px;padding:10px 12px;font-size:.8rem;color:var(--text-main);box-shadow:0 6px 18px rgba(0,0,0,.45);pointer-events:none}
-.stat-tooltip-title{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.5px;font-size:.7rem;margin-bottom:6px}
+.stat-tooltip-title{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.5px;font-size:.75rem;margin-bottom:6px}
 .stat-tooltip-row{display:flex;justify-content:space-between;gap:12px;padding:2px 0}
 .stat-tooltip-label{color:var(--text-muted)}
 .stat-tooltip-val{color:var(--text-main);font-family:var(--mono);white-space:nowrap}
 .stat-tooltip-empty{color:var(--text-muted);font-style:italic}
 .custom-select{position:relative}
-.custom-select-trigger{width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--bg-base);border:1px solid var(--border);border-radius:4px;padding:9px 12px;color:var(--text-main);font-family:inherit;font-size:.88rem;cursor:pointer;text-align:left;transition:border-color .15s ease}
+.custom-select-trigger{width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--bg-base);border:1px solid var(--border);border-radius:4px;padding:9px 12px;color:var(--text-main);font-family:inherit;font-size:.95rem;cursor:pointer;text-align:left;transition:border-color .15s ease}
 .custom-select-trigger:focus,.custom-select-trigger:hover{border-color:var(--accent);outline:0}
 .custom-select.open .custom-select-trigger{border-color:var(--accent);border-bottom-left-radius:0;border-bottom-right-radius:0}
 .custom-select-trigger-label{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.custom-select-caret{color:var(--text-muted);flex-shrink:0;transition:transform .15s ease;font-size:.7rem}
+.custom-select-caret{color:var(--text-muted);flex-shrink:0;transition:transform .15s ease;font-size:.75rem}
 .custom-select.open .custom-select-caret{transform:rotate(180deg)}
 .custom-select-panel{position:relative;z-index:5;max-height:340px;overflow-y:auto;background:var(--bg-base);border:1px solid var(--accent);border-top:none;border-radius:0 0 4px 4px;padding:4px}
 .custom-select-panel[hidden]{display:none}
@@ -186,23 +216,23 @@ body::after{content:'';position:fixed;inset:0;background:repeating-linear-gradie
 .custom-select-option-name{font-size:.85rem;font-weight:600}
 .custom-select-option-stats{display:flex;flex-wrap:wrap;gap:5px}
 .equip-stat-chips{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:2px}
-.stat-chip{display:inline-flex;align-items:center;gap:3px;background:rgba(255,255,255,.04);border:1px solid var(--border);border-radius:10px;padding:2px 7px;font-size:.7rem;font-family:var(--mono);color:var(--text-muted);white-space:nowrap}
+.stat-chip{display:inline-flex;align-items:center;gap:3px;background:rgba(255,255,255,.04);border:1px solid var(--border);border-radius:10px;padding:2px 7px;font-size:.75rem;font-family:var(--mono);color:var(--text-muted);white-space:nowrap}
 .stat-chip-icon{font-size:1rem;line-height:1;vertical-align:-1px}
 .stat-chip-delta{font-weight:700}
 .stat-chip-delta.up{color:var(--accent)}
 .stat-chip-delta.down{color:var(--error)}
-.stat-chip-current{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:var(--accent)}
-.stat-chip-empty{font-size:.7rem;color:var(--text-muted);font-style:italic}
+.stat-chip-current{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:var(--accent)}
+.stat-chip-empty{font-size:.75rem;color:var(--text-muted);font-style:italic}
 .stat-icon-legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;padding-top:10px;border-top:1px solid var(--border)}
 .stat-icon-legend-item{display:inline-flex;align-items:center;gap:5px;font-size:.78rem;color:var(--text-muted)}
 .loc-mat-name .stat-chip-icon{margin-left:5px}
 .loc-mat-pct .stat-chip-delta{margin-left:6px}
-.loc-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(350px,1fr));gap:15px}
+.loc-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(350px,100%),1fr));gap:15px}
 .loc-card{background:var(--bg-card);border-radius:8px;border:1px solid var(--border);overflow:hidden;transition:border-color .2s}
 .loc-card:hover{border-color:rgba(255,255,255,.1)}
 .loc-empty{padding:40px;text-align:center;color:var(--text-muted);grid-column:1/-1;background:var(--bg-card);border-radius:8px;border:1px dashed var(--border);list-style:none}
 .loc-header{background:rgba(0,0,0,.3);padding:15px;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:flex-start}
-.loc-name{font-weight:700;font-size:1.15rem;color:var(--text-main);line-height:1.3;margin:0}
+.loc-name{font-weight:700;font-size:1.0625rem;color:var(--text-main);line-height:1.3;margin:0}
 .loc-sys{font-size:.75rem;color:var(--text-muted);background:var(--border);border:1px solid rgba(255,255,255,.1);padding:3px 8px;border-radius:12px;text-transform:uppercase;font-weight:700;letter-spacing:1px}
 .loc-body{padding:15px;display:flex;flex-direction:column;gap:15px}
 .loc-method-group{background:var(--bg-base);border-radius:6px;padding:12px;border-left:3px solid #555}
@@ -211,7 +241,7 @@ body::after{content:'';position:fixed;inset:0;background:repeating-linear-gradie
 .loc-method-group.Hand{border-left-color:var(--success)}
 .loc-method-title{font-size:.8rem;font-weight:700;text-transform:uppercase;margin:0 0 10px 0;color:var(--text-muted);letter-spacing:.5px}
 .loc-mat-table{width:100%;border-collapse:collapse}
-.loc-mat-table thead th{font-size:.7rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:.5px;text-align:left;border-bottom:1px solid var(--border);padding-bottom:6px;font-weight:700}
+.loc-mat-table thead th{font-size:.75rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:.5px;text-align:left;border-bottom:1px solid var(--border);padding-bottom:6px;font-weight:700}
 .loc-mat-table thead th:last-child{text-align:right}
 .loc-mat-table td{padding:6px 0;border-bottom:1px dashed var(--border);font-size:.95rem}
 .loc-mat-table tbody tr:last-child td{border-bottom:none;padding-bottom:0}
@@ -235,7 +265,7 @@ body::after{content:'';position:fixed;inset:0;background:repeating-linear-gradie
 .sig-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:15px}
 .sig-card{background:var(--bg-card);border-radius:8px;padding:15px;border:1px solid var(--border);border-left:4px solid var(--border);cursor:pointer;position:relative;transition:background .2s,transform .1s}
 .sig-card:focus-visible,.sig-card:hover{background:rgba(255,255,255,.03);transform:translateY(-2px);outline:0}
-.sig-tier-badge{position:absolute;top:12px;right:12px;font-size:.65rem;font-weight:800;padding:3px 8px;border-radius:4px;background:var(--bg-base);text-transform:uppercase;letter-spacing:.5px}
+.sig-tier-badge{position:absolute;top:12px;right:12px;font-size:.75rem;font-weight:800;padding:3px 8px;border-radius:4px;background:var(--bg-base);text-transform:uppercase;letter-spacing:.5px}
 .sig-card-name{font-size:1.15rem;font-weight:700;margin:0 0 8px 0;color:var(--text-main)}
 .sig-card-rs{font-size:1.5rem;color:var(--accent);font-family:var(--mono);font-weight:700;margin:0}
 .sig-note{font-size:.75rem;color:var(--text-muted);margin:12px 0 0 0;border-top:1px solid var(--border);padding-top:12px;display:flex;justify-content:space-between;align-items:center}
@@ -246,7 +276,7 @@ body::after{content:'';position:fixed;inset:0;background:repeating-linear-gradie
 .mining-subtab{background:var(--bg-card);color:var(--text-muted);border:1px solid var(--border);padding:8px 16px;border-radius:4px;cursor:pointer;font-size:.85rem;font-weight:600;transition:.2s;text-transform:uppercase}
 .mining-subtab.active{background:rgba(0,229,160,.1);color:var(--accent);border-color:var(--accent)}
 .mining-subtab:hover:not(.active){color:var(--text-main);border-color:var(--text-muted)}
-.method-tag{font-family:var(--mono);font-size:.7rem;padding:3px 8px;border-radius:4px;font-weight:800;text-transform:uppercase;letter-spacing:.5px}
+.method-tag{font-family:var(--mono);font-size:.75rem;padding:3px 8px;border-radius:4px;font-weight:800;text-transform:uppercase;letter-spacing:.5px}
 .method-ship{background:rgba(96,160,255,.1);border:1px solid rgba(96,160,255,.3);color:var(--theme)}
 .method-roc{background:rgba(255,149,0,.1);border:1px solid rgba(255,149,0,.3);color:var(--gold)}
 .method-hand{background:rgba(0,229,160,.1);border:1px solid rgba(0,229,160,.25);color:var(--success)}
@@ -285,15 +315,15 @@ body::after{content:'';position:fixed;inset:0;background:repeating-linear-gradie
 .route-summary{display:flex;gap:20px;flex-wrap:wrap;background:rgba(0,229,160,.08);border:1px solid rgba(0,229,160,.25);border-radius:6px;padding:12px 18px;margin-bottom:18px}
 .route-summary-stat{display:flex;flex-direction:column}
 .route-summary-stat .num{font-family:var(--mono);color:var(--accent);font-size:1.3rem;font-weight:700}
-.route-summary-stat .lbl{color:var(--text-muted);font-size:.72rem;text-transform:uppercase;letter-spacing:.5px}
+.route-summary-stat .lbl{color:var(--text-muted);font-size:.75rem;text-transform:uppercase;letter-spacing:.5px}
 .preset-grid{list-style:none;margin:0 0 20px 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:15px}
 .preset-card{background:var(--bg-card);border:1px solid var(--border);border-top:3px solid var(--border);border-radius:8px;padding:20px;cursor:pointer;text-align:left;font:inherit;color:inherit;transition:border-color .2s,background .2s,transform .1s}
 .preset-card:hover{border-color:rgba(255,255,255,.2);transform:translateY(-2px)}
 .preset-card.active{border-color:var(--accent);border-top-color:var(--accent);background:rgba(0,229,160,.06)}
 .preset-icon{font-size:1.8rem;margin-bottom:10px}
 .preset-name{font-family:var(--heading);font-size:1rem;font-weight:700;color:var(--text-main);margin:0 0 8px 0;text-transform:uppercase;letter-spacing:.5px}
-.preset-desc{color:var(--text-muted);font-size:.85rem;line-height:1.55;margin:0}
-.preset-best-for{margin-top:12px;font-size:.72rem;color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:.5px}
+.preset-desc{color:var(--text-muted);font-size:.95rem;line-height:1.55;margin:0}
+.preset-best-for{margin-top:12px;font-size:.75rem;color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:.5px}
 .stat-bar-row{margin-bottom:18px}
 .stat-bar-row:last-child{margin-bottom:0}
 .stat-bar-label{display:flex;justify-content:space-between;align-items:baseline;font-size:.85rem;font-weight:700;color:var(--text-main);margin-bottom:8px}
@@ -305,10 +335,10 @@ body::after{content:'';position:fixed;inset:0;background:repeating-linear-gradie
 .greenzone-wrap{background:var(--bg-card);border:1px solid var(--border);border-radius:8px;padding:18px 20px;margin-bottom:20px}
 .greenzone-track{position:relative;height:30px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.04) 0 2px,transparent 2px 10px);border:1px solid var(--border);border-radius:6px;overflow:hidden}
 .greenzone-fill{position:absolute;top:0;bottom:0;left:50%;background:rgba(0,229,160,.35);border-left:2px solid var(--accent);border-right:2px solid var(--accent);transform:translateX(-50%);transition:width .4s ease}
-.greenzone-caption{display:flex;justify-content:space-between;font-size:.7rem;color:var(--text-muted);margin-top:8px;text-transform:uppercase;letter-spacing:.5px}
+.greenzone-caption{display:flex;justify-content:space-between;font-size:.75rem;color:var(--text-muted);margin-top:8px;text-transform:uppercase;letter-spacing:.5px}
 .weakness-box{background:rgba(239,68,68,.08);border:1px solid rgba(239,68,68,.3);border-left:4px solid var(--error);padding:15px 20px;border-radius:4px;margin-bottom:15px;display:flex;align-items:flex-start;gap:15px}
 .weakness-icon{font-size:1.3rem;margin-top:2px}
-.weakness-text{font-size:.9rem;color:var(--text-main);line-height:1.5}
+.weakness-text{font-size:.95rem;color:var(--text-main);line-height:1.5}
 .weakness-text strong{color:var(--error)}
 .stat-select-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:12px 0}
 .stat-select-chip{display:flex;align-items:center;gap:10px;background:var(--bg-base);border:1px solid var(--border);border-radius:6px;padding:10px 14px;cursor:pointer;transition:border-color .2s,background .2s;user-select:none}
@@ -334,29 +364,29 @@ body::after{content:'';position:fixed;inset:0;background:repeating-linear-gradie
 .trip-note { color: var(--text-muted); font-size: 0.82rem; line-height: 1.6; margin: 14px 0; }
 .trip-stop { border: 1px solid rgba(255,179,0,0.25); border-left: 3px solid #FFB300; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; background: rgba(255,179,0,0.03); }
 .trip-stop-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
-.trip-step { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #FFB300; }
+.trip-step { font-size: .75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #FFB300; }
 .trip-stop-head strong { font-size: 1rem; }
-.trip-sys, .trip-dist { font-size: 0.72rem; color: var(--text-muted); border: 1px solid rgba(255,255,255,0.15); border-radius: 3px; padding: 1px 6px; }
+.trip-sys, .trip-dist { font-size: .75rem; color: var(--text-muted); border: 1px solid rgba(255,255,255,0.15); border-radius: 3px; padding: 1px 6px; }
 .trip-mat { display: flex; justify-content: space-between; gap: 12px; font-size: 0.85rem; padding: 3px 0; border-bottom: 1px solid rgba(255,255,255,0.05); }
 .trip-mat:last-child { border-bottom: 0; }
-.trip-poor em { color: #ff8c00; font-style: normal; font-size: 0.72rem; }
+.trip-poor em { color: #ff8c00; font-style: normal; font-size: .75rem; }
 .trip-poor { opacity: 0.85; }
 .trip-num { color: var(--text-muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
-</style>
+body{font-weight:500}h1,h2,h3,h4{line-height:1.25}.loc-mat-table td,.loc-mat-table th,.stat-chip,.sig-note,.preset-best-for{line-height:1.4}html body .nc-sub,html body .nc-cave-foot,html body .nc-note{line-height:1.45}@media (max-width:700px){html body .header-cta-row{gap:6px}html body .header-sub-cta{flex-direction:row;align-items:center;justify-content:space-between;text-align:left;white-space:normal;padding:8px 10px;gap:10px}html body .header-sub-text{text-align:left;min-width:0}html body .header-sub-title,html body .header-sub-desc{white-space:normal}html body .header-sub-desc strong{white-space:nowrap}html body .sub-action-btn{flex-shrink:0;min-height:44px;padding:6px 12px}}@media (pointer:coarse){html body .tab-btn,html body .mining-subtab,html body .equip-add-btn,html body .loc-select,html body .custom-select-trigger,html body .mguide summary,html body .ml-btn,html body .nc-jump-lnk,html body .mw-wrap button,html body .mw-wrap summary,html body .mw-bar,html body .rf-wrap button,html body .rf-chip,html body .rf-lbtn{min-height:44px}html body .nc-jump-lnk,html body .ml-btn,html body .rf-chip{display:inline-flex;align-items:center}html body .nc-rocks-toggle,html body .nc-toggle{position:relative}html body .nc-rocks-toggle::after,html body .nc-toggle::after{content:"";position:absolute;left:0;right:0;top:50%;height:44px;transform:translateY(-50%)}}</style>
 </head>
-<body>
+<body><div class="tp-offsite tp-bar"><a href="#community-tools">Three more free tools worth a look</a><span class="tp-sep">|</span>built by CMDR Quattro at <a href="https://citizen-starter-guide.com/" rel="noopener" target="_blank">Citizen Starter Guide</a></div>
 
     <header class="site-header">
         <h1>Star Citizen Mining Material Finder <span class="patch-badge">Patch 4.10</span></h1>
         <p class="tool-guide-line">Mining Tool and Beginner Guide</p>
-        <p class="site-subtitle">Live drop-rate data for every mineable resource in Stanton, Pyro, and Nyx &mdash; including Hadanite and Quantainium &mdash; built and maintained by CMDR Quattro.</p>
+        <p class="site-subtitle">Drop rates for every mineable material in Stanton, Pyro and Nyx, including Hadanite and Quantainium. Built and maintained by CMDR Quattro.</p>
     </header>
 
     <main id="main-grid">
         <div class="screen active" id="loading-screen">
             <div class="spinner" aria-hidden="true"></div>
             <p class="loading-title">Loading Mining Material Finder&hellip;</p>
-            <p style="color:var(--text-muted)">Fetching compiled 4.10 game data...</p>
+            <p style="color:var(--text-muted)">Loading locations and drop rates&hellip;</p>
             <div id="error-output"></div>
         </div>
 
@@ -394,8 +424,6 @@ body::after{content:'';position:fixed;inset:0;background:repeating-linear-gradie
                     <div class="tab-bar" aria-label="Mining tool views" role="tablist">
                         <button aria-selected="false" class="tab-btn" id="tab-guide" onclick='switchTab("guide")' role="tab">Beginner Guide</button>
                         <button aria-selected="true" class="tab-btn active" id="tab-locs" onclick='switchTab("locs")' role="tab">Locations & Percentages</button>
-                        <button aria-selected="false" class="tab-btn" id="tab-scan" onclick='switchTab("scan")' role="tab">Signature Checker</button>
-                        <button aria-selected="false" class="tab-btn" id="tab-trip" onclick='switchTab("trip")' role="tab">Mining Trip Planner</button>
                         <button aria-selected="false" class="tab-btn" id="tab-refine" onclick='switchTab("refine")' role="tab">Refining Methods</button>
                         <button aria-selected="false" class="tab-btn" id="tab-gear" onclick='switchTab("gear")' role="tab">Loadout & Gear</button>
                     </div>
@@ -406,8 +434,8 @@ body::after{content:'';position:fixed;inset:0;background:repeating-linear-gradie
             <div class="advisory-box" id="pyro-protip-box">
                 <div class="advisory-icon" aria-hidden="true">⚠️</div>
                 <div class="advisory-text">
-                    <strong>PRO TIP:</strong> Focus your mining operations in <strong>Pyro</strong> &mdash; its materials are far higher quality on average than what is present in Stanton &mdash; and run <strong>vehicle</strong> loops on the Pyro bodies, where a single material fills the whole deposit table, if you're grinding aUEC right now. See the breakdown below for why.
-                    <span>Note: Sadaryx & Savrilium can currently largerly be found at Rock Breaker Contract locations, but can be mined around Nyx but its relatively rare. Need help? Check out the <a href="https://citizen-starter-guide.com/rock-breaker-interactive-guide/" rel="noopener" target="_blank" style="color:var(--accent);text-decoration:underline">Rock Breaker Interactive Guide on Citizen Starter Guide</a>.</span>
+                    <strong>PRO TIP:</strong> Materials in <strong>Pyro</strong> are higher quality on average than in Stanton. If you are grinding aUEC, run <strong>vehicle</strong> loops on the Pyro bodies, where one material fills the whole deposit table. The breakdown is below.
+                    <span>Note: Sadaryx comes only from hand mining inside the Rock Breaker Contract stations. Savrilium is richest in those stations' large geode and turns up at 1.5% in the Glaciem Ring and Keeger Belt in Nyx. For the contract itself, see the <a href="https://citizen-starter-guide.com/rock-breaker-interactive-guide/" rel="noopener" target="_blank" style="color:var(--accent);text-decoration:underline">Rock Breaker Interactive Guide on Citizen Starter Guide</a>.</span>
                 </div>
             </div>
 
@@ -419,27 +447,27 @@ body::after{content:'';position:fixed;inset:0;background:repeating-linear-gradie
 
     <section aria-labelledby="how-to-heading" class="content-section">
         <h2 id="how-to-heading">How to Use the Mining Material Finder</h2>
-        <p>Start on the Locations & Percentages tab and choose a system &mdash; Stanton, Pyro, or Nyx &mdash; using the tabs above the location grid. Select up to three materials you need from the dropdown filters; the tool instantly narrows the list to locations that contain all of them and sorts the results by combined yield, so the best spot lands at the top. Each location card breaks results down by mining method (Ship, Vehicle — ROC and other ground vehicles — or Hand) so you know exactly what equipment to bring before you fly out. Prefer scanning in the field instead? Switch to the Signature Checker tab and enter the raw RS reading from your ship's HUD &mdash; the tool runs the cluster math instantly and tells you the material, rarity tier, and node count before you commit to a burn. The underlying data is rebuilt from the game's files for every major mining patch, including 4.10.</p>
+        <p>Start on the Locations & Percentages tab and choose a system (Stanton, Pyro or Nyx) using the tabs above the location grid. Select up to three materials you need from the dropdown filters; the tool instantly narrows the list to locations that contain all of them and sorts the results by combined yield, so the best spot lands at the top. Each location card breaks results down by mining method (Ship, Vehicle for the ROC and other ground vehicles, or Hand) so you know exactly what equipment to bring before you fly out. Prefer scanning in the field instead? Open the Signature Scanner at the top of the page and enter the raw RS reading from your ship's HUD: the tool runs the cluster math instantly and tells you the material, rarity tier, and node count before you commit to a burn. The underlying data is rebuilt from the game's files for every major mining patch, including 4.10.</p>
     </section>
 
     <section aria-labelledby="percentages-heading" class="content-section">
         <h2 id="percentages-heading">How to Read Ship, Vehicle, and Hand Mining Percentages</h2>
-        <p>Every location card lists three potential mining methods &mdash; Ship, Vehicle (ROC and other ground vehicles), and Hand &mdash; and each material under those headings shows a percentage. That number is not how much of the material exists at the location; it's the statistical likelihood of encountering that specific resource when you scan or break open a node using that method at that location. A material listed at 35% under Ship Mining means roughly one in three ship-mineable deposits you crack open there will yield that resource, while the remaining nodes are made up of the other materials listed in that same group. Because the three methods pull from separate node pools, a location can have a high Quantainium chance via Ship mining and a completely different profile via Hand or vehicle mining. Always check the method that matches the equipment you're flying with &mdash; a location with great Ship percentages won't help you if you're running a ROC on the surface.</p>
+        <p>Every location card lists three potential mining methods: Ship, Vehicle (ROC and other ground vehicles) and Hand. Each material under those headings shows a percentage. That number is not how much of the material exists at the location; it's the statistical likelihood of encountering that specific resource when you scan or break open a node using that method at that location. A material listed at 35% under Ship Mining means roughly one in three ship-mineable deposits you crack open there will yield that resource, while the remaining nodes are made up of the other materials listed in that same group. Because the three methods pull from separate node pools, a location can have a high Quantainium chance via Ship mining and a completely different profile via Hand or vehicle mining. Always check the method that matches the equipment you're flying with: a location with great Ship percentages won't help you if you're running a ROC on the surface.</p>
     </section>
 
     <section aria-labelledby="hadanite-heading" class="content-section">
         <h2 id="hadanite-heading">Best Locations for Hadanite, Quantainium, and Rare Ore in 4.10</h2>
-        <p>If you're optimizing a mining loop for Star Citizen 4.10, start by matching the material to the method, because most of them only exist under one. Vehicle mining is the cleanest case: every Pyro body with a ground deposit table is a single material at 100% &mdash; Feynmaline on Ignis, Fuego, Terminus and Pyro IV, Glacosite on Monox, Adir and Vuur, Beradom on Pyro I, Bloom and Fairo &mdash; so a ROC or ATLS run there never wastes a scan. In Stanton the best ground deposit is Aberdeen, the moon orbiting Hurston, at 64% Feynmaline. Hadanite is hand-only and a flat 6% everywhere it appears, so pick the closest of the sixteen sites rather than hunting a better percentage. Quantainium is ship-only and never above 1.7%, and it decays from the moment you extract it, so route planning matters more than the number &mdash; filter for it above and find one close to a refinery. Rarer ores like Taranite, Bexalite, and Riccite tend to cluster in Pyro's less-traveled fields, rewarding pilots willing to fly further for a heavier payout per scoop. Use the material filters above rather than a static guide, since exact percentages and hot spots shift between patches.</p>
+        <p>If you're optimizing a mining loop for Star Citizen 4.10, start by matching the material to the method, because most of them only exist under one. Vehicle mining is the cleanest case: every Pyro body with a ground deposit table is a single material at 100%: Feynmaline on Ignis, Fuego, Terminus and Pyro IV, Glacosite on Monox, Adir and Vuur, Beradom on Pyro I, Bloom and Fairo: so a ROC or ATLS run there never wastes a scan. In Stanton the best ground deposit is Aberdeen, the moon orbiting Hurston, at 64% Feynmaline. Hadanite is hand-only and a flat 6% everywhere it appears, so pick the closest of the sixteen sites rather than hunting a better percentage. Quantainium is ship-only and never above 1.7%, and it decays from the moment you extract it, so route planning matters more than the number: filter for it above and find one close to a refinery. Rarer ores like Taranite, Bexalite, and Riccite tend to cluster in Pyro's less-traveled fields, rewarding pilots willing to fly further for a heavier payout per scoop. Use the material filters above rather than a static guide, since exact percentages and hot spots shift between patches.</p>
     </section>
 
     <section aria-labelledby="system-breakdown-heading" class="content-section">
         <h2 id="system-breakdown-heading">System Breakdown: Stanton vs. Pyro</h2>
-        <p>Stanton is the original, UEE-regulated system, and it shows in the mineral data: decades of corporate and player mining activity have thinned out the highest-purity nodes, so the average resource quality you'll encounter there skews lower, even though it's by far the safer system to operate in. Pyro is newer, lawless, and largely unmined, which means its asteroid fields and surface deposits still carry a noticeably higher concentration of high-tier materials. That's the basis of the Pro Tip above: if raw yield and material quality are your priority, Pyro consistently outperforms Stanton, at the cost of UEE security and longer, riskier supply runs. A handful of materials, including Sadaryx and Savrilium, are currently exclusive to Rock Breaker Contract locations regardless of system. Mining is also one of the most repeatable ways to grind aUEC, whether you're saving toward a bigger hull or just covering routine repairs and ammo &mdash; chaining high-percentage Ship and ROC locations through the filters above gets you to a usable total faster than mining wherever you happen to be.</p>
+        <p>Stanton is the original, UEE-regulated system, and it shows in the mineral data: decades of corporate and player mining activity have thinned out the highest-purity nodes, so the average resource quality you'll encounter there skews lower, even though it's by far the safer system to operate in. Pyro is newer, lawless, and largely unmined, which means its asteroid fields and surface deposits still carry a noticeably higher concentration of high-tier materials. That's the basis of the Pro Tip above: if raw yield and material quality are your priority, Pyro consistently outperforms Stanton, at the cost of UEE security and longer, riskier supply runs. A handful of materials, including Sadaryx and Savrilium, are currently exclusive to Rock Breaker Contract locations regardless of system. Mining is also one of the most repeatable ways to grind aUEC, whether you're saving toward a bigger hull or just covering routine repairs and ammo: chaining high-percentage Ship and ROC locations through the filters above gets you to a usable total faster than mining wherever you happen to be.</p>
     </section>
 
     <section aria-labelledby="refining-heading" class="content-section">
         <h2 id="refining-heading">Refining Methods: Speed, Cost, and Yield Trade-offs</h2>
-        <p>Finding the ore is only half the loop &mdash; what you do with it at the refinery matters just as much. Star Citizen offers nine refining methods, split across three speed tiers (Slow, Normal, Fast) with three trade-off profiles in each: Efficient, Normal, and Wasteful. Efficient methods run slowest for their speed tier but return the highest yield per unit of raw ore, which is the right call for scarce or high-value hauls like Hadanite and Quantainium. Wasteful methods finish fastest for their tier but lose more material to slag, so save them for cheap, plentiful ore when turnover matters more than yield. Normal methods split the difference and are the sensible default when you're not optimizing for either extreme. Check the Refining Methods tab above to compare all nine side by side &mdash; speed, cost, and yield &mdash; before committing your haul to a refinery.</p>
+        <p>Finding the ore is only half the loop: what you do with it at the refinery matters just as much. Star Citizen offers nine refining methods, split across three speed tiers (Slow, Normal, Fast) with three trade-off profiles in each: Efficient, Normal, and Wasteful. Efficient methods run slowest for their speed tier but return the highest yield per unit of raw ore, which is the right call for scarce or high-value hauls like Hadanite and Quantainium. Wasteful methods finish fastest for their tier but lose more material to slag, so save them for cheap, plentiful ore when turnover matters more than yield. Normal methods split the difference and are the sensible default when you're not optimizing for either extreme. Check the Refining Methods tab above to compare all nine side by side (speed, cost, and yield) before committing your haul to a refinery.</p>
     </section>
 
     <section aria-labelledby="faq-heading" class="content-section" id="faq">
@@ -447,36 +475,36 @@ body::after{content:'';position:fixed;inset:0;background:repeating-linear-gradie
 
         <div class="faq-item">
             <h3>How do I use the RS signature scanner?</h3>
-            <p>Switch to the Signature Checker tab and type the raw RS number shown on your ship's mining HUD into the scanner input. The tool runs exact cluster math against the full signature database and instantly returns the matching material, rarity tier, mining method, and how many nodes make up that cluster.</p>
+            <p>Open the Signature Scanner at the top of the page and type the raw RS number shown on your ship's mining HUD into the scanner input. The tool runs exact cluster math against the full signature database and instantly returns the matching material, rarity tier, mining method, and how many nodes make up that cluster.</p>
         </div>
 
         <div class="faq-item">
             <h3>Where is the best place to mine Hadanite in Star Citizen?</h3>
-            <p>Hadanite is hand-mined, not vehicle-mined, and it sits at a flat 6% wherever it appears &mdash; sixteen locations across Stanton and Pyro, including Aberdeen and Ita around Hurston, Cellin, Daymar and Yela around Crusader, and most of the Pyro bodies. Because the chance is the same everywhere, the best Hadanite spot is simply the closest one to you: filter for it above and pick by travel time, not by percentage.</p>
+            <p>Hadanite is hand-mined, not vehicle-mined, and it sits at a flat 6% wherever it appears: sixteen locations across Stanton and Pyro, including Aberdeen and Ita around Hurston, Cellin, Daymar and Yela around Crusader, and most of the Pyro bodies. Because the chance is the same everywhere, the best Hadanite spot is simply the closest one to you: filter for it above and pick by travel time, not by percentage.</p>
         </div>
 
         <div class="faq-item">
             <h3>Where do I find Quantainium in Patch 4.10?</h3>
-            <p>Quantainium is ship-mined only &mdash; it appears in no vehicle or hand deposit &mdash; and it is rare wherever it shows up, peaking at 1.7% around Euterpe and Clio and never reaching 2% anywhere. Filter for it above to find the closest node, and plan the run before you scoop: it decays from the moment you extract it.</p>
+            <p>Quantainium is ship-mined only (it appears in no vehicle or hand deposit) and it is rare wherever it shows up, peaking at 1.7% around Euterpe and Clio and never reaching 2% anywhere. Filter for it above to find the closest node, and plan the run before you scoop: it decays from the moment you extract it.</p>
         </div>
 
         <div class="faq-item">
             <h3>What is the fastest way to make aUEC for in-game ship prices?</h3>
-            <p>There's no single fastest method, but chaining high-percentage Ship and ROC mining locations &mdash; especially for top-value nodes like Hadanite and Quantainium &mdash; is one of the most consistent, repeatable aUEC income loops in the game. Use the filters above to line up the best-yield locations for materials you can sell, then route to the trade terminal paying the most for your haul.</p>
+            <p>There's no single fastest method, but chaining high-percentage Ship and ROC mining locations (especially for top-value nodes like Hadanite and Quantainium) is one of the most consistent, repeatable aUEC income loops in the game. Use the filters above to line up the best-yield locations for materials you can sell, then route to the trade terminal paying the most for your haul.</p>
         </div>
 
         <div class="faq-item">
             <h3>Where can I find Sadaryx and Savrilium?</h3>
-            <p>Sadaryx really is exclusive to Rock Breaker Contract sites — hand mining at the Breaker Stations interior, at 25%. Savrilium is not: it is 66.7% at the Breaker Stations Large Geode, but it also turns up at 1.5% in both the Keeger Belt and the Glaciem Ring, so it can be ship-mined in Nyx without a contract. Check active Rock Breaker contracts first for either one — the odds there are far better.</p>
+            <p>Sadaryx really is exclusive to Rock Breaker Contract sites: hand mining at the Breaker Stations interior, at 25%. Savrilium is not: it is 66.7% at the Breaker Stations Large Geode, but it also turns up at 1.5% in both the Keeger Belt and the Glaciem Ring, so it can be ship-mined in Nyx without a contract. Check active Rock Breaker contracts first for either one: the odds there are far better.</p>
         </div>
 
         <div class="faq-item">
             <h3>Which Star Citizen refining method should I use?</h3>
-            <p>It depends on what you're refining. Use an Efficient method &mdash; Dinyx Solventation, Ferron Exchange, or Pyrometric Chromalysis &mdash; for scarce or high-value ore like Hadanite and Quantainium, since it returns the highest yield per unit of raw input. Use a Wasteful method &mdash; Kazen Winnowing, Cormack Method, or XCR Reaction &mdash; for cheap, plentiful ore when you need fast turnover instead. Normal methods are a reasonable default when you're not optimizing for either extreme. See the Refining Methods tab above for the full breakdown of all nine methods.</p>
+            <p>It depends on what you're refining. Use an Efficient method (Dinyx Solventation, Ferron Exchange, or Pyrometric Chromalysis) for scarce or high-value ore like Hadanite and Quantainium, since it returns the highest yield per unit of raw input. Use a Wasteful method (Kazen Winnowing, Cormack Method, or XCR Reaction) for cheap, plentiful ore when you need fast turnover instead. Normal methods are a reasonable default when you're not optimizing for either extreme. See the Refining Methods tab above for the full breakdown of all nine methods.</p>
         </div>
     </section>
 
-    <footer class="site-footer">
+    <section class="tp-offsite tp-promo" id="community-tools"><h2>More tools for the same trip</h2><p class="tp-lead">The full <a href="https://citizen-starter-guide.com/star-citizen-community-tools/" rel="noopener" target="_blank">Star Citizen tools directory</a> lists everything built here, plus the community tools worth bookmarking.</p><div class="tp-grid"><div class="tp-card"><h3>Blueprint Finder</h3><p>Locate the best places to farm crafting blueprints, and track the materials each one needs.</p><a class="tp-btn" href="https://citizen-starter-guide.com/star-citizen-blueprint-finder/" rel="noopener" target="_blank">Open tool</a></div><div class="tp-card"><h3>Contested Zone Organizer</h3><p>Coordinate loot splits and shared inventory on high risk salvage and CZ runs.</p><a class="tp-btn" href="https://citizen-starter-guide.com/sc-contested-zone-group-inventory-organizer/" rel="noopener" target="_blank">Open tool</a></div><div class="tp-card"><h3>Beacon Net</h3><p>Put out a live call for medics, fuel or an escort, and find crew who answer.</p><a class="tp-btn" href="https://citizen-starter-guide.com/sc-beacon-net-crew-org-finder/" rel="noopener" target="_blank">Open tool</a></div></div></section><aside class="tp-offsite tp-ref"><h3>Veterans: help new recruits</h3><p>The Referral Code Randomizer puts your code in front of new players, so they get a bonus starting cache and you get the recruitment reward.</p><a class="tp-btn" href="https://citizen-starter-guide.com/star-citizen-referral-code-randomizer/" rel="noopener" target="_blank">Open the randomizer</a></aside><footer class="site-footer">
         <h2>Intel Links</h2>
         <nav aria-label="External resource links">
             <ul>
@@ -490,7 +518,7 @@ body::after{content:'';position:fixed;inset:0;background:repeating-linear-gradie
         <p class="legal">Designed and maintained by CMDR Quattro. Fly safe. Mine deep.</p>
     </footer>
 
-    <script>const COMPILED_JSON_FILE="mining_compiled.json";const METHOD_LABEL={Ship:"Ship",ROC:"Vehicle",Hand:"Hand"},methodLabel=e=>METHOD_LABEL[e]||e;let SIGNATURE_DB=[],FLAT_LOCS=[],SORTED_MATS=[],activeTab="locs",sigSearchQuery="",locSearchQuery="",sigMethodFilter="All",locFilters=["","",""],locSystemFilter="All",refineQualityFilter="All";const EQUIPMENT_JSON_FILE="mining_equipment.json",SHOPPING_LIST_KEY="sc_mining_shopping_list"
+    <script>const COMPILED_JSON_FILE="mining_compiled.json";const METHOD_LABEL={Ship:"Ship",ROC:"Vehicle",Hand:"Hand"},methodLabel=e=>METHOD_LABEL[e]||e;let SIGNATURE_DB=[],FLAT_LOCS=[],SORTED_MATS=[],activeTab="locs",sigSearchQuery="",locSearchQuery=function(){try{var e=(new URLSearchParams(location.search).get("loc")||"").slice(0,60);return e&&(window.__locLink=1),e}catch(e){return""}}(),sigMethodFilter="All",locFilters=["","",""],locSystemFilter="All",refineQualityFilter="All";const EQUIPMENT_JSON_FILE="mining_equipment.json",SHOPPING_LIST_KEY="sc_mining_shopping_list"
 ;let EQUIP_ITEMS=[],EQUIP_BY_ID={},equipCategoryFilter="All",equipSearchQuery="",shoppingList=new Map;try{const e=JSON.parse(localStorage.getItem(SHOPPING_LIST_KEY)||"[]");if(Array.isArray(e)){const t=e.map(e=>Array.isArray(e)?e:[e,1]);shoppingList=new Map(t)}}catch(e){}const PLAYER_LOCATION_KEY="sc_mining_player_location";let playerLocation={system:"",region:""};try{
 const e=JSON.parse(localStorage.getItem(PLAYER_LOCATION_KEY)||"null");e&&e.system&&e.region&&(playerLocation=e)}catch(e){}function savePlayerLocation(){localStorage.setItem(PLAYER_LOCATION_KEY,JSON.stringify(playerLocation))}const REFINING_METHODS=[{name:"Dinyx Solventation",speedTier:"Slow",quality:"Efficient",speed:"Very Low",cost:"Low",yieldLevel:"High"},{name:"Thermonatic Deposition",
 speedTier:"Slow",quality:"Normal",speed:"Low",cost:"Low",yieldLevel:"Moderate"},{name:"Kazen Winnowing",speedTier:"Slow",quality:"Wasteful",speed:"Moderate",cost:"Low",yieldLevel:"Low"},{name:"Ferron Exchange",speedTier:"Normal",quality:"Efficient",speed:"Low",cost:"Moderate",yieldLevel:"High"},{name:"Electrostarolysis",speedTier:"Normal",quality:"Normal",speed:"Moderate",cost:"Moderate",
@@ -498,7 +526,7 @@ yieldLevel:"Moderate"},{name:"Cormack Method",speedTier:"Normal",quality:"Wastef
 quality:"Wasteful",speed:"High",cost:"High",yieldLevel:"Low"}],REFINE_QUAL_CLASS={Efficient:"method-hand",Normal:"method-ship",Wasteful:"method-roc"},REFINE_COST_RANK={Low:0,Moderate:1,High:2};function bestCostEffective(e){return REFINING_METHODS.filter(t=>t.quality===e&&"High"!==t.cost).sort((e,t)=>REFINE_COST_RANK[t.cost]-REFINE_COST_RANK[e.cost])[0]}function esc(e){
 const t=document.createElement("div");return t.textContent=String(e??""),t.innerHTML}function populateDatalists(){const e=Array.from(new Set(FLAT_LOCS.map(e=>e.name))).sort(),t=document.getElementById("loc-name-list");t&&(t.innerHTML=e.map(e=>`<option value="${esc(e)}">`).join(""));const n=Array.from(new Set(SIGNATURE_DB.map(e=>e.name))).sort(),a=document.getElementById("sig-name-list")
 ;a&&(a.innerHTML=n.map(e=>`<option value="${esc(e)}">`).join(""))}function rankByQuery(e,t,n){return function(a,o){const s=t(a).toLowerCase(),i=t(o).toLowerCase(),r=s===e;if(r!==(i===e))return r?-1:1;const l=0===s.indexOf(e);if(l!==(0===i.indexOf(e)))return l?-1:1;const c=-1!==s.indexOf(e);return c!==(-1!==i.indexOf(e))?c?-1:1:n(a,o)}}async function fetchGameData(){try{
-const e=await fetch(COMPILED_JSON_FILE);if(!e.ok)throw new Error(`HTTP error! status: ${e.status}`);const t=await e.json();document.getElementById("version-label").innerText="LIVE BUILD: "+t.version,SORTED_MATS=t.materials,FLAT_LOCS=t.locations.map(e=>{const t=new Set(e.allMats);return{...e,allMatsSet:t,searchHay:[e.name,e.system,...t].join(" ").toLowerCase()}}),
+const e=await fetch(COMPILED_JSON_FILE);if(!e.ok)throw new Error(`HTTP error! status: ${e.status}`);const t=await e.json();document.getElementById("version-label").innerText="PATCH "+String(t.version).split(".").slice(0,2).join("."),SORTED_MATS=t.materials,FLAT_LOCS=t.locations.map(e=>{const t=new Set(e.allMats);return{...e,allMatsSet:t,searchHay:[e.name,e.system,...t].join(" ").toLowerCase()}}),
 SIGNATURE_DB=(t.signatures||[]).map(e=>({...e,searchHay:[e.name,e.method,e.tier,e.note].filter(Boolean).join(" ").toLowerCase()})),populateDatalists(),document.getElementById("loading-screen").classList.remove("active"),document.getElementById("app-screen").classList.add("active"),renderUI()}catch(e){console.error("Fetch error:",e),
 document.getElementById("error-output").innerHTML=`\n                    <div class="error-msg">\n                        Failed to load <code>${COMPILED_JSON_FILE}</code>.<br><br>\n                        Error details: ${e.message}\n                    </div>\n                `,document.querySelector(".spinner").style.display="none"}}function switchTab(e){activeTab=e,Array.prototype.forEach.call(document.querySelectorAll(".tab-bar .tab-btn"),function(b){var on=b.id==="tab-"+e;b.classList.toggle("active",on),b.setAttribute("aria-selected",on?"true":"false")}),renderUI()}
 /* ══ MINING TRIP PLANNER ══════════════════════════════════════════════════
@@ -787,7 +815,7 @@ function renderUI(){let e=document.getElementById("tab-content");e.innerHTML="";
       <p>Once you are there, it is a matter of finding a rock worth the time:</p>
       <ol>
         <li>Switch to scanning mode with <span class="mg-key">V</span>, then ping with <span class="mg-key">Tab</span>. Just tap it. The scroll wheel changes the shape of the ping: a longer, narrower cone straight ahead, or a shallower one that sweeps wider. Fitting a better radar improves what comes back, so it is worth upgrading if you mine often.</li>
-        <li>Markers appear on your HUD with a distance and a signature value attached. You can put that signature into the <b>Signature Checker</b> tab on this page before you have gone anywhere near the rock.</li>
+        <li>Markers appear on your HUD with a distance and a signature value attached. You can put that signature into the <b>Signature Scanner</b> at the top of this page before you have gone anywhere near the rock.</li>
         <li>It will tell you the rock type and what should be inside it, or give you a range of possibilities. If it looks like it holds what you came for, fly to it. If not, keep pinging and find one that does. This is the step that saves the most time, because flying to a rock is the expensive part.</li>
         <li>Once you are on a rock worth taking, switch to mining mode with <span class="mg-key">M</span>, aim at the deposit and leave the reticle on it. Your HUD changes and you get the exact percentages of what is inside.</li>
       </ol>
@@ -875,7 +903,7 @@ const t=["All",...Array.from(new Set(FLAT_LOCS.map(e=>e.system))).sort()].map(e=
 t+=`<option value="${esc(n)}" ${locFilters[e]===n?"selected":""}>${esc(n)}</option>`}),`<label class="sr-only" for="loc-filter-${e}">Required material ${e+1}</label><select id="loc-filter-${e}" class="loc-select" data-filter-idx="${e}">${t}</select>`}).join("")
 ;e.innerHTML=`\n                <div class="loc-filters">\n                    <div class="loc-filters-top">\n                        <div style="display:flex; align-items:center; gap: 15px;">\n                            <span style="color:var(--text-muted); font-size:0.85rem; font-weight:bold; text-transform:uppercase; letter-spacing:1px; margin-top:5px;">Filter System:</span>\n                            <div class="mining-subtabs" id="loc-sys-tabs">${t}</div>\n                        </div>\n                        <label class="sr-only" for="loc-search">Search mining locations</label>\n                        <input type="text" id="loc-search" class="sig-search" list="loc-name-list" autocomplete="off" placeholder="Search by location, system, or material..." value="${esc(locSearchQuery)}">\n                    </div>\n                    <div class="loc-filters-bottom">\n                        <div style="width:100%; font-size:0.85rem; font-weight:700; color:var(--text-muted); margin-bottom:4px; text-transform:uppercase; letter-spacing:0.5px;">Filter by Materials (Must contain ALL):</div>\n                        <div style="display:flex; gap:10px; width:100%; flex-wrap:wrap;" id="loc-mat-selects">${n}</div>\n                    </div>\n                </div>\n                <ul class="loc-grid" id="loc-grid" aria-label="Mining locations matching current filters"></ul>\n            `,
 document.getElementById("loc-search").addEventListener("input",function(e){locSearchQuery=e.target.value,renderLocationResults()}),document.getElementById("loc-sys-tabs").addEventListener("click",function(e){const t=e.target.closest("[data-sys]");t&&(locSystemFilter=t.dataset.sys,Array.from(document.getElementById("loc-sys-tabs").children).forEach(e=>e.classList.toggle("active",e===t)),
-renderLocationResults())}),document.getElementById("loc-mat-selects").addEventListener("change",function(e){const t=e.target.closest("select[data-filter-idx]");t&&(locFilters[parseInt(t.dataset.filterIdx,10)]=t.value,renderLocationResults())}),renderLocationResults()}function renderLocationResults(){const e=document.getElementById("loc-grid");if(!e)return
+renderLocationResults())}),document.getElementById("loc-mat-selects").addEventListener("change",function(e){const t=e.target.closest("select[data-filter-idx]");t&&(locFilters[parseInt(t.dataset.filterIdx,10)]=t.value,renderLocationResults())}),renderLocationResults(),__locJump()}function __locJump(){if(!window.__locLink)return;window.__locLink=0;setTimeout(function(){var e=document.getElementById("loc-search");e&&e.scrollIntoView({block:"center"})},60)}function renderLocationResults(){const e=document.getElementById("loc-grid");if(!e)return
 ;const t=locFilters.filter(e=>""!==e),n=locSearchQuery.toLowerCase().trim();let a=FLAT_LOCS;n&&(a=a.filter(e=>-1!==e.searchHay.indexOf(n))),"All"!==locSystemFilter&&(a=a.filter(e=>e.system===locSystemFilter)),t.length>0&&(a=a.filter(e=>t.every(t=>e.allMatsSet.has(t)))),a.forEach(e=>{let n=0;t.length>0&&["Ship","ROC","Hand"].forEach(a=>{e.methods[a]&&e.methods[a].forEach(e=>{
 t.includes(e.name)&&(n+=e.chance)})}),e.sortScore=n});const o=t.length>0?(e,t)=>t.sortScore-e.sortScore:(e,t)=>e.name.localeCompare(t.name);if(a.sort(n?rankByQuery(n,e=>e.name,o):o),e.innerHTML="",0===a.length)return void(e.innerHTML='<li class="loc-empty">No locations found matching your filters.</li>');const s=document.createDocumentFragment();a.forEach(e=>{
 if(!e.methods||0===Object.keys(e.methods).length)return;let n="";["Ship","ROC","Hand"].forEach(a=>{
@@ -1052,6 +1080,10 @@ wireSelectTooltip(d.querySelector(".custom-select-trigger"),()=>EQUIP_BY_ID[n.ga
 ;const c=l.length?`<div style="display:flex; justify-content:flex-end; margin-bottom:15px;"><button type="button" class="equip-add-btn" id="manual-cart-btn" style="width:auto; padding:10px 20px;">${String.fromCodePoint(128722)} Cart Entire ${esc(t.name)} Loadout</button></div><div id="manual-cart-confirm"></div>`:""
 ;e.innerHTML=`\n                ${c}\n                ${i||'<div class="loc-empty" style="display:block;">Select a laser above to see combined stats.</div>'}\n                ${a?`\n                    <div class="stop-card">\n                        <div class="stop-header"><span class="stop-num">Gadget: ${esc(a.name)}</span></div>\n                        <table class="loc-mat-table"><tbody>${r||'<tr><td colspan="2" style="color:var(--text-muted);">No stats available.</td></tr>'}</tbody></table>\n                    </div>\n                `:""}\n                <div class="route-summary">\n                    <div class="route-summary-stat"><span class="num">${o.toLocaleString()}</span><span class="lbl">aUEC Loadout Cost</span></div>\n                </div>\n            `,
 l.length&&document.getElementById("manual-cart-btn").addEventListener("click",function(){const e=addBuildToCart(l);document.getElementById("manual-cart-confirm").innerHTML=cartConfirmationHTML(e)})}window.onload=function(){fetchGameData(),fetchEquipmentData()}</script>
-    <script src="node_contents_addon.js?v=14" defer></script>
+    <script src="node_contents_addon.js?v=15" defer></script>
+<script src="map_link_data.js?v=1" defer></script>
+<script src="map_link_addon.js?v=4" defer></script>
+<script src="mining_widgets_addon.js?v=4" defer></script>
+<script src="refinery_addon.js?v=3" defer></script>
 </body>
 </html>

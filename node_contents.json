@@ -2729,6 +2729,18 @@
    ]
   },
   {
+   "rock": "mineablerock_asteroidbespoke_template",
+   "ores": [
+    "Aluminum"
+   ]
+  },
+  {
+   "rock": "mineablerock_asteroidbespoke_valak",
+   "ores": [
+    "Carinitepure"
+   ]
+  },
+  {
    "rock": "mineablerock_asteroidcommon_template",
    "ores": [
     "Aluminum"
@@ -2772,6 +2784,18 @@
    ]
   },
   {
+   "rock": "mineablerock_fps_aphorite_v5",
+   "ores": [
+    "Aphorite"
+   ]
+  },
+  {
+   "rock": "mineablerock_fps_dolivine_v5",
+   "ores": [
+    "Dolivine"
+   ]
+  },
+  {
    "rock": "mineablerock_fps_floor_blocker_placeholder",
    "ores": [
     "Flowstone"
@@ -2796,6 +2820,12 @@
    ]
   },
   {
+   "rock": "mineablerock_fps_sadaryx_v5",
+   "ores": [
+    "Sadaryx"
+   ]
+  },
+  {
    "rock": "mineablerock_fps_vlkirradiatedmineablepearls",
    "ores": [
     "Vlklimpet"
@@ -2808,9 +2838,58 @@
    ]
   },
   {
+   "rock": "mineablerock_groundvehicle_feynmaline_v5",
+   "ores": [
+    "Feynmaline"
+   ]
+  },
+  {
+   "rock": "mineablerock_groundvehicle_glacosite_v5",
+   "ores": [
+    "Glacosite"
+   ]
+  },
+  {
+   "rock": "mineablerock_surfacecommon_aluminum_v5",
+   "ores": [
+    "Aluminum",
+    "Corundum"
+   ]
+  },
+  {
+   "rock": "mineablerock_surfacecommon_copper_v5",
+   "ores": [
+    "Copper",
+    "Tin"
+   ]
+  },
+  {
+   "rock": "mineablerock_surfacecommon_hephaestanite_v5",
+   "ores": [
+    "Hephaestanite",
+    "Quartz",
+    "Silicon"
+   ]
+  },
+  {
+   "rock": "mineablerock_surfacecommon_quartz_v5",
+   "ores": [
+    "Hephaestanite",
+    "Quartz",
+    "Silicon"
+   ]
+  },
+  {
    "rock": "mineablerock_surfacecommon_template",
    "ores": [
     "Aluminum"
+   ]
+  },
+  {
+   "rock": "mineablerock_surfacecommon_tin_v5",
+   "ores": [
+    "Copper",
+    "Tin"
    ]
   },
   {
@@ -2820,9 +2899,38 @@
    ]
   },
   {
+   "rock": "mineablerock_surfacelegendary_savrilium_v5",
+   "ores": [
+    "Gold",
+    "Savrilium"
+   ]
+  },
+  {
    "rock": "mineablerock_surfacelegendary_template",
    "ores": [
     "Aluminum"
+   ]
+  },
+  {
+   "rock": "mineablerock_surfacerare_beryl_v5",
+   "ores": [
+    "Beryl"
+   ]
+  },
+  {
+   "rock": "mineablerock_surfacerare_bexalite_v5",
+   "ores": [
+    "Bexalite",
+    "Borase",
+    "Gold"
+   ]
+  },
+  {
+   "rock": "mineablerock_surfacerare_gold_v5",
+   "ores": [
+    "Bexalite",
+    "Borase",
+    "Gold"
    ]
   },
   {
@@ -2832,9 +2940,46 @@
    ]
   },
   {
+   "rock": "mineablerock_surfaceuncommon_agricium_v5",
+   "ores": [
+    "Agricium",
+    "Aslarite",
+    "Titanium"
+   ]
+  },
+  {
+   "rock": "mineablerock_surfaceuncommon_aslarite_v5",
+   "ores": [
+    "Agricium",
+    "Aslarite",
+    "Titanium"
+   ]
+  },
+  {
+   "rock": "mineablerock_surfaceuncommon_laranite_v5",
+   "ores": [
+    "Laranite",
+    "Tungsten"
+   ]
+  },
+  {
    "rock": "mineablerock_surfaceuncommon_template",
    "ores": [
     "Aluminum"
+   ]
+  },
+  {
+   "rock": "mineablerock_surfaceuncommon_titanium_v5",
+   "ores": [
+    "Agricium",
+    "Aslarite",
+    "Titanium"
+   ]
+  },
+  {
+   "rock": "mineablerock_surfaceuncommon_torite_v5",
+   "ores": [
+    "Torite"
    ]
   },
   {

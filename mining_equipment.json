@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-21",
  "source": "game files and our own shop captures",
  "items": [
   {
@@ -1059,7 +1059,7 @@
    "id": 4399,
    "name": "Deluge Module",
    "category": "Mining Modules",
-   "company": "Thermyte Concern",
+   "company": "Greycat Industrial",
    "size": "",
    "vendors": [],
    "attributes": {
